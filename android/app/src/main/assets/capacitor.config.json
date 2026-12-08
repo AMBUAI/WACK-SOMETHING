@@ -1,0 +1,12 @@
+{
+	"appId": "com.wacksomething.game",
+	"appName": "Wack Something",
+	"webDir": "dist",
+	"android": {
+		"allowMixedContent": false,
+		"backgroundColor": "#101736"
+	},
+	"server": {
+		"androidScheme": "https"
+	}
+}
